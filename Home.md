@@ -1,7 +1,7 @@
 **Welcome to the Applause wiki!**
 Here you can find the following...
 
-Wireframes
+[WireFrames](https://github.com/TroyRandall/Applause/wiki/Frontend-Wireframes)
 
 [Database Schema](https://github.com/TroyRandall/Applause/wiki/Database-Schema)
 
