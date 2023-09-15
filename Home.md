@@ -3,7 +3,7 @@ Here you can find the following...
 
 Wireframes
 
-Database Schema
+[Database Schema](https://github.com/TroyRandall/Applause/wiki/Database-Schema)
 
 User Stories
 
