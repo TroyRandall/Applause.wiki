@@ -14,22 +14,29 @@
 
 
 
+
+
 ![LandingPage2WireFrame](https://github.com/TroyRandall/Applause/assets/105599802/afcecb01-9143-48b8-bb0b-e31bb4f4d2ef)
+
 ***
 
 
 
 ![LandingPage3WireFrame](https://github.com/TroyRandall/Applause/assets/105599802/f2e18831-9907-40ea-a0f6-eebb50e1c0f4)
+
 ***
 
 # **Login/Sign Up Wireframes**
 
 
 ![LoginSignUpWireFrame](https://github.com/TroyRandall/Applause/assets/105599802/24d63433-4254-4612-8240-a2d4f91a254d)
+
+
 ***
 
 
 ![LoginSignUpErrorsWireFrame](https://github.com/TroyRandall/Applause/assets/105599802/995e9959-653c-425b-aafa-6cda74a0783b)
+
 ***
 
 
@@ -37,16 +44,19 @@
 
 
 ![FeedWireFrame](https://github.com/TroyRandall/Applause/assets/105599802/00e2ec09-f82d-4ba6-a440-63b0464921b3)
+
 ***
 
 # **Profile Wireframes**
 
 
 ![Profile1WireFrame](https://github.com/TroyRandall/Applause/assets/105599802/4c7ebfd0-2082-420f-af46-20aca88410c7)
+
 ***
 
 
 ![Profile2WireFrame](https://github.com/TroyRandall/Applause/assets/105599802/228b8567-9035-4c5a-a2b8-400554cedac5)
+
 ***
 
 # **Create Comment Wireframes**
