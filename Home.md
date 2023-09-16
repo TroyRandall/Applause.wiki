@@ -7,4 +7,4 @@ Here you can find the following...
 
 [User Stories](https://github.com/TroyRandall/Applause/wiki/User-Stories)
 
-Features List
+[Application Features](https://github.com/TroyRandall/Applause/wiki/Features-List)
