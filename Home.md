@@ -5,6 +5,5 @@ Here you can find the following...
 
 [Database Schema](https://github.com/TroyRandall/Applause/wiki/Database-Schema)
 
-User Stories
-
+[User Stories](https://github.com/TroyRandall/Applause/wiki/User-Stories)
 Features List
